@@ -1,19 +1,84 @@
-#Sistem E-Agenda Berbasis Web
+Identitas Mahasiswa
+- **Nama** : Septina Asti Nabila
+- **NIM**  : 23215005
+- **Tempat PKL** : Dinas Perpustakaan dan Kearsipan Kab. Tegal 
 
-Sistem E-Agenda Berbasis Web merupakan aplikasi yang dirancang untuk membantu pengelolaan agenda dan kegiatan instansi secara digital. Sistem ini memudahkan administrator dalam mengelola data pengguna, pegawai, agenda pimpinan, serta jadwal kegiatan sehingga proses pencatatan menjadi lebih efektif, efisien, dan terorganisir.
+Judul Sistem : **Perancangan Sistem E-Agenda Pimpinan Berbasis Web untuk Pengelolaan Agenda dan Kegiatan Instansi Perpustakaan**
 
-##Latar Belakang
+Deskripsi Sistem :
+Sistem E-Agenda Berbasis Web merupakan aplikasi yang dirancang untuk membantu pengelolaan agenda pimpinan dan kegiatan instansi secara terkomputerisasi. Sistem ini memudahkan administrator dalam mengelola data pengguna, data pegawai, agenda pimpinan, serta jadwal kegiatan sehingga proses pencatatan dan pencarian data menjadi lebih efektif dan efisien.
 
-Pengelolaan agenda secara manual sering menyebabkan kesulitan dalam pencarian data, penjadwalan, dan monitoring kegiatan. Oleh karena itu, dibangun aplikasi berbasis web yang dapat membantu proses pengelolaan agenda secara terpusat.
+Teknologi yang Digunakan :
+- HTML
+- CSS
+- JavaScript
+- PHP Native
+- MySQL
+- Bootstrap
+- XAMPP
+- Sublime Text
 
-##Tujuan
+Cara Menjalankan Sistem Secara Lokal : 
+### 1. Clone Repository
 
-- Mempermudah pengelolaan agenda pimpinan.
-- Mempermudah pencatatan kegiatan instansi.
-- Mengelola data pegawai dan pengguna.
-- Menyajikan informasi agenda secara cepat dan akurat.
+```bash
+git clone https://github.com/AstiNabila/Sistem-E-Agenda-Berbasis-Web-.git
+```
 
-##Fitur
+### 2. Pindahkan Folder Project
+
+Salin folder project ke direktori:
+
+```
+C:\xampp\htdocs\
+```
+
+---
+
+### 3. Jalankan XAMPP
+
+Aktifkan layanan berikut:
+
+- Apache
+- MySQL
+
+---
+
+### 4. Import Database
+
+1. Buka browser.
+2. Masuk ke **http://localhost/phpmyadmin**.
+3. Buat database baru (misalnya `e_agenda`).
+4. Import file database (.sql) yang tersedia pada project.
+
+---
+
+### 5. Konfigurasi Koneksi Database
+
+Pastikan file konfigurasi database telah sesuai.
+
+Contoh konfigurasi:
+
+```php
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "e_agenda";
+```
+
+---
+
+### 6. Jalankan Aplikasi
+
+Buka browser kemudian akses:
+
+```
+http://localhost/E-Agenda
+```
+
+---
+
+## Fitur Sistem
 
 - Login Admin
 - Dashboard
@@ -21,73 +86,11 @@ Pengelolaan agenda secara manual sering menyebabkan kesulitan dalam pencarian da
 - Manajemen Data Pegawai
 - Manajemen Agenda Pimpinan
 - Manajemen Jadwal Kegiatan
-- CRUD (Create, Read, Update, Delete)
-- Pencarian Data
+- CRUD Data
 - Logout
 
-##Teknologi yang Digunakan
+---
 
-- HTML5
-- CSS3
-- JavaScript
-- PHP
-- MySQL
-- Bootstrap
-- Sublime Text
-- XAMPP
+## Lisensi
 
-##Struktur Folder
-
-```text
-Sistem-E-Agenda-Berbasis-Web/
-│
-├── assets/
-├── css/
-├── js/
-├── images/
-├── database/
-├── index.php
-├── login.php
-├── dashboard.php
-└── README.md
-```
-
-##Cara Menjalankan Project
-
-1. Clone repository
-
-```bash
-git clone https://github.com/AstiNabila/Sistem-E-Agenda-Berbasis-Web-.git
-```
-
-2. Pindahkan folder project ke dalam direktori `htdocs` pada XAMPP.
-
-3. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-
-4. Import database melalui phpMyAdmin.
-
-5. Buka browser dan akses
-
-```
-http://localhost/Sistem-E-Agenda-Berbasis-Web
-```
-
-##Tampilan Sistem
-
-- Halaman Login
-- Dashboard
-- Data User
-- Data Pegawai
-- Data Agenda
-- Jadwal Kegiatan
-
-
-##Pengembang
-
-**Septina Asti Nabila**
-
-Program Studi S1 Teknik Informatika
-
-##Lisensi
-
-Project ini dibuat untuk keperluan akademik dan pembelajaran.
+Repository ini dibuat untuk memenuhi kebutuhan Praktik Kerja Lapangan (PKL) dan sebagai media pembelajaran.
